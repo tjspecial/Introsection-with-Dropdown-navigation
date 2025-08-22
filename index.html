@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <section class="dropdown-menu">
+    <div class="dropdown-container">
+      <div class="close-menu-container">
+        <img src="./images/icon-close-menu.svg" alt="Close menu icon showing an X symbol for closing the dropdown navigation in a minimal, neutral interface" class="close-menu">
+      </div>
+      <div class="dropdown-links">
+        <div>
+          <button class="features-button" type="button">
+            <h2>Features</h2>
+            <img src = "./images/icon-arrow-down.svg" alt="arrow-down" class="arrow-down">
+            <img src = "./images/icon-arrow-up.svg" alt="arrow-up" class="arrow-up" hidden>
+          </button>
+            <div class="features-icon">
+              <div>
+                <img src="./images/icon-todo.svg" alt="todo-icon">
+                <p>Todo List</p>
+              </div>
+              <div>
+                <img src="./images/icon-calendar.svg" alt="calendar-icon">
+                <p>Calendar</p>
+              </div>
+              <div>
+                <img src="./images/icon-reminders.svg" alt="reminder-icon">
+                <p>Reminders</p>
+              </div>
+              <div>
+                <img src="./images/icon-planning.svg" alt="planning-icon">
+                <p>Plannings</p>
+              </div>
+            </div>
+        </div>
+        <div>  
+          <button class="company-button">
+            <h2>Company</h2>
+            <img src = "./images/icon-arrow-down.svg" alt="arrow-down" class="arrow-down">
+            <img src = "./images/icon-arrow-up.svg" alt="arrow-up" class="arrow-up" hidden>
+          </button>
+          <div class="company-icon">
+            <p>History</p>
+            <p>Our Team</p>
+            <p>Blog</p>
+          </div>
+        </div>
+        <div class="dropdown-links-container">
+          <h2>Careers</h2>
+          <h2>About</h2>
+        </div>
+      
+        <div class="login-register">
+          <button class="login">Login</button>
+          <button class="register">Register</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="main-hero">
+    <header>
+      <div class="logo-container">
+        <div class="logo">
+          <img src="./images/logo.svg" alt="logo-icon">
+          <div class="nav-links">
+            <div>
+              <button class="features-button2" type="button">
+                <h2>Features</h2>
+                <img src="images/icon-arrow-down.svg" alt="arrow-down" class="arrow-down2">
+                <img src="images/icon-arrow-up.svg" alt="arrow-up" class="arrow-up2">     
+              </button>
+              <div class="features-icon2">
+                <div>
+                  <img src="./images/icon-todo.svg" alt="todo-icon">
+                  <p>Todo List</p>
+                </div>
+                <div>
+                  <img src="./images/icon-calendar.svg" alt="calendar-icon">
+                  <p>Calendar</p>
+                </div>
+                <div>
+                  <img src="./images/icon-reminders.svg" alt="reminder-icon">
+                  <p>Reminders</p>
+                </div>
+                <div>
+                  <img src="./images/icon-planning.svg" alt="planning-icon">
+                  <p>Plannings</p>
+                </div>
+              </div>
+            </div>
+            <div>   
+              <button class="company-button2">
+                <h2>Company</h2>
+                <img src="images/icon-arrow-down.svg" alt="arrow-down" class="arrow-down2">
+                <img src="images/icon-arrow-up.svg" alt="arrow-up" class="arrow-up2">
+              </button>
+              <div class="company-icon2">
+                <p>History</p>
+                <p>Our Team</p>
+                <p>Blog</p>
+              </div>
+            </div>
+            <div class="nav-links-container">
+              <h2>Careers</h2>
+              <h2>About</h2>
+            </div> 
+          </div>
+        </div>
+        <div class="login-register-container">
+          <button class="login">Login</button>
+          <button class="register">Register</button>
+        </div>
+        <img src="./images/icon-menu.svg" alt="menu-icon" class="menu-icon">
+      </div>
+    </header>
+
+    <main>
+      <div>
+        <picture>
+          <source media="(min-width:40rem)" srcset="./images/image-hero-desktop.png">
+          <img src="./images/image-hero-mobile.png" alt="hero-image">
+        </picture>
+      </div>
+      
+      <div class="hero-text-container">
+        <div class="hero-text">
+          <h1>Make remote work</h1>
+
+          <p>Get your team in sync, no matter your location. Streamline processes, 
+          create team rituals, and watch productivity soar.</p>
+
+          <button>Learn more</button>
+        </div>
+        <footer>
+          <img src="./images/client-databiz.svg" alt="databiz-logo">
+          <img src="./images/client-audiophile.svg" alt="audiophile-logo">
+          <img src="./images/client-meet.svg" alt="meet-logo">
+          <img src="./images/client-maker.svg" alt="maker-logo">
+        </footer>
+      </div>
+    </main>
+
+  </section> 
+  <script src="./script.js"></script> 
+</body>
+</html>

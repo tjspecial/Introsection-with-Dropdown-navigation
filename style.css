@@ -1,0 +1,419 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  word-break: break-word;
+  /* outline: 1px solid red; */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  -webkit-font-smoothing: antialiased;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body, h1, h2, h3, h4, p,
+figure, blockquote, dl, dd {
+  margin-block-end: 0;
+}
+
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h1, h2, h3, h4,
+button, input, label {
+  line-height: 1.1;
+}
+
+h1, h2,
+h3, h4 {
+  text-wrap: balance;
+}
+
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+input, button,
+textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+textarea:not([rows]) {
+  min-height: 10em;
+}
+
+:target {
+  scroll-margin-block: 5ex;
+}
+
+body {
+  font-family: 'Epilogue', sans-serif;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem;
+}
+
+picture {
+  padding-top: 1rem;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.hero-text h1 {
+  font-size: 2.4rem;
+  padding-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  text-align: center;
+  padding-bottom: 1.5rem;
+}
+
+.hero-text button {
+  padding: 1.2rem;
+  border-radius: 1rem;
+  background-color: black;
+  color: white;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 1.5rem;
+  margin-bottom: 3rem;
+  gap: 2rem;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  display: none; 
+}
+
+.dropdown-container {
+  margin-top: 2rem;
+}
+
+.close-menu-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 2rem;
+  margin-right: 2rem;
+}
+
+.dropdown-links {
+  padding-left: 1.5rem;
+}
+
+.arrow-up {
+  display: none;
+}
+
+.features-button {
+  display: flex;
+  background-color: white;
+  gap: 1rem;
+  padding-bottom: 1rem;
+}
+
+.features-button h2 {
+  font-size: 1.2rem;
+}
+
+.features-button img {
+  padding: 0.5rem;
+}
+
+.features-icon {
+  padding-left: 1rem;
+  display: none;
+}
+
+.features-icon div {
+  display: flex;
+  gap: 1rem;
+  padding: 0.3rem;
+}
+
+.features-icon div img {
+  padding: 0.3rem;
+}
+
+.features-icon div p {
+  padding-top: 0.2rem;
+}
+
+.company-button {
+  display: flex;
+  background-color: white;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  margin-top: 1rem;
+}
+
+.company-button h2 {
+  font-size: 1.2rem;
+}
+
+.company-button img {
+  padding: 0.5rem;
+}
+
+.company-icon {
+  margin-left: 1.5rem;
+  display: none;
+}
+
+.company-icon p {
+  padding: 0.5rem;
+}
+
+.dropdown-links-container {
+  margin-top: 1rem;
+}
+
+.dropdown-links-container h2 {
+  font-size: 1.2rem;
+  padding-bottom: 2rem;
+}
+
+.arrow-up {
+  display: none;
+}
+
+.login-register {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1rem;
+  justify-content: center;
+}
+
+.login-register button {
+  padding: 1rem;
+  border-radius: 1rem;
+  margin: 0.5rem;
+}
+
+.login {
+  background-color: white;
+}
+
+.register {
+  background-color: white;
+  border: 1px solid black;
+}
+
+.nav-links {
+  display: none;
+}
+
+.login-register-container {
+  display: none;
+}
+
+@media screen and (min-width: 40rem) {
+ 
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    position: relative; 
+  }
+
+  .arrow-up2 {
+    display: none;
+  }
+
+  .features-button2 {
+    cursor: pointer;
+  }
+
+  .features-icon2 {
+    position: absolute;
+    top: 100%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    padding: 0.4rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    display: none;
+  }
+
+  .features-icon2 div {
+    display: flex;
+    gap: 1rem;
+    padding: 0.3rem;
+  }
+
+  .features-icon2 div img {
+    padding: 0.3rem;
+  }
+
+  .features-icon2 div p {
+    padding-top: 0.2rem;
+  }
+
+  .company-button2 {
+    margin: 0;
+    cursor: pointer;
+  }
+
+  .company-icon2 {
+    position: absolute;
+    right: 37%;
+    top: 100%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    display: none;
+  }
+
+  .nav-links button {
+    display: flex;
+    padding-top: 1rem;
+    padding-right: 0.8rem;
+    background-color: white;
+    cursor: pointer;
+  }
+
+  .nav-links h2 {
+    font-family: 'Epilogue', sans-serif;
+    font-weight: 500;
+    font-size: 1.2rem;
+  }
+
+  .nav-links img {
+    padding: 0.5rem;
+  }
+
+  .nav-links-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    padding: 1rem;
+  }
+
+  .nav-links-container h2 {
+    font-weight: 500;
+    font-size: 1.2rem;
+    cursor: pointer;
+  }
+
+  .menu-icon {
+    display: none;
+  } 
+
+  .login-register-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .login {
+    cursor: pointer;
+  }
+
+  .register {
+    border: 1px solid black;
+    padding: 1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+  }
+
+  main {
+    display: flex;
+    flex-direction: row;
+    padding: 6rem;
+    gap: 2rem;
+    
+  }
+
+  .hero-text-container {
+    order: -1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 2.5rem;
+  }
+
+  .hero-text h1 {
+    align-self: flex-start;
+    font-size: 3rem;
+  
+  }
+
+  .hero-text p {
+    text-align: left;
+    align-self: flex-start;
+  }
+
+  .hero-text button {
+    align-self: flex-start
+  }
+
+  .hero-text button:hover {
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+    cursor: pointer;
+  }
+
+  footer {
+    align-self: flex-start;
+    margin-top: 4rem;
+  }
+
+}
